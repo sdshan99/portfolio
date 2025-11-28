@@ -14,7 +14,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
-            const offsetTop = target.offsetTop - 20;
+            const offsetTop = target.offsetTop;
             window.scrollTo({
                 top: offsetTop,
                 behavior: 'smooth'
