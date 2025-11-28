@@ -1,0 +1,15 @@
+This is a placeholder file for your resume.
+
+Please replace this file with your actual resume PDF.
+
+To add your resume:
+1. Save your resume as a PDF file
+2. Name it "resume.pdf"
+3. Place it in the assets/ folder (same location as this file)
+
+Or, if you want to use a different filename, update the link in index.html:
+
+Find this line:
+<a href="assets/resume.pdf" class="btn btn-secondary" target="_blank">Resume</a>
+
+And change "resume.pdf" to your actual filename.
