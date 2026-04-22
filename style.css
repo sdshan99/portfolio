@@ -80,7 +80,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .section-title {
-    font-size: 2.5rem;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
     text-align: center;
     margin-bottom: 1rem;
     background: var(--gradient-1);
@@ -325,25 +325,23 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-title {
-    font-size: 3.5rem;
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
     margin-bottom: 0.5rem;
     animation: fadeInUp 0.8s ease;
     font-weight: 900;
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-    letter-spacing: -2px;
-    white-space: nowrap;
+    letter-spacing: -1px;
 }
 
 .hero-subtitle {
-    font-size: 2rem;
+    font-size: clamp(1.1rem, 2.2vw, 1.8rem);
     margin-bottom: 1rem;
     font-weight: 600;
     animation: fadeInUp 1s ease;
-    white-space: nowrap;
 }
 
 .hero-company {
-    font-size: 1.3rem;
+    font-size: clamp(0.85rem, 1.4vw, 1.2rem);
     margin-bottom: 1rem;
     font-weight: 500;
     color: rgba(255, 255, 255, 0.95);
@@ -570,8 +568,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 1.5rem;
     margin-top: 3rem;
 }
 
@@ -625,12 +623,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .skill-card h3 {
-    font-size: 1.1rem;
+    font-size: 0.9rem;
     color: var(--text-color);
     font-weight: 700;
     transition: color 0.4s ease;
     position: relative;
     z-index: 1;
+    word-break: break-word;
 }
 
 .skill-card:hover h3 {
@@ -865,6 +864,15 @@ h1, h2, h3, h4, h5, h6 {
 .project-tech i {
     font-size: 1.5rem;
     color: var(--primary-color);
+}
+
+.project-badge {
+    display: inline-block;
+    background: var(--gradient-4);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
 }
 
 /* ===== Education Section ===== */
