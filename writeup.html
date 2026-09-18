@@ -218,6 +218,8 @@
         <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin: 2rem 0; justify-content: center;">
             <a href="#essdi" class="back-btn" style="margin: 0;"><i class="fas fa-industry"></i> ESSDi Corp</a>
             <a href="#wipro" class="back-btn" style="margin: 0;"><i class="fas fa-building"></i> Wipro Limited</a>
+            <a href="#bofa" class="back-btn" style="margin: 0;"><i class="fas fa-university"></i> Bank of America</a>
+            <a href="#appliedai" class="back-btn" style="margin: 0;"><i class="fas fa-robot"></i> Applied AI</a>
             <a href="#academic" class="back-btn" style="margin: 0;"><i class="fas fa-flask"></i> Research & Development</a>
             <a href="#publications" class="back-btn" style="margin: 0;"><i class="fas fa-file-alt"></i> Publications</a>
             <a href="#certifications" class="back-btn" style="margin: 0;"><i class="fas fa-certificate"></i> Certifications</a>
@@ -225,15 +227,18 @@
 
         <!-- ESSDi Section -->
         <div class="writeup-section" id="essdi">
-            <h2>At ESSDi Infotech Corporation (Dec 2019 - Feb 2021)</h2>
-            <p><strong>Software Engineer - Garment & Fashion Technology</strong></p>
+            <h2>At ESSDi Infotech Corporation (Nov 2019 - Feb 2021)</h2>
+            <p><strong>Associate Software Engineer - Garment & Fashion Technology</strong></p>
             <p>At ESSDi Infotech, I wasn't just writing code; I was building tools that challenged conventions and driving business growth through innovative solutions in the garment manufacturing industry.</p>
             
+            <h3>3D Garment CAD — Graphics Core</h3>
+            <p>Primary engineer on a 3D garment CAD product. Built the graphics core: a GLSL shader pipeline with real-time cloth physics simulation, NURBS / parametric curve engines, and GPU rendering performance tuning (DeckGL / WebGL) to hold interactive frame rates on large models.</p>
+
             <h3>Automatic Pattern Creation System</h3>
-            <p>Engineered an Automatic Pattern Creation System using Python, NumPy, and TensorFlow with Support Vector Networks, automating pattern grading, marker making, and size scaling. This innovation reduced manual design time from 8+ hours to minutes and increased productivity by 65% across 250+ styles. The system leveraged machine learning models trained on thousands of garment patterns, allowing intelligent prediction of optimal pattern layouts, grading rules, and cutting strategies.</p>
+            <p>Engineered an Automatic Pattern Creation System in Python, NumPy, and TensorFlow using Support Vector Machines (SVM) to automate pattern grading and size scaling. It cut manual design time from 8+ hours to minutes across 250+ styles.</p>
             
-            <h3>2D Nesting and Marker Planning Application</h3>
-            <p>Developed a high-performance 2D Nesting and Marker Planning application using RUST and JavaScript/TypeScript for fabric optimization. Traditional nesting applications struggled with efficiency, but by re-engineering the system in Rust and applying heuristic algorithms, we achieved 15% material savings and onboarded 12 enterprise apparel clients, driving 30% revenue growth.</p>
+            <h3>2D Nesting and Marker Planning — Rust Optimizer</h3>
+            <p>Designed a Rust combinatorial optimizer for the fabric cutting-stock (nesting / packing) problem using a no-fit-polygon approach with area-descending sort, conflict-aware backtracking, and timeout-with-fallback heuristics to minimize material waste.</p>
             
             <h3>ML-Powered Quality Control</h3>
             <p>Built ML-powered image-processing pipelines using Python, Scikit-learn, PyTorch, and OpenCV for automated fabric defect detection and quality control. These systems could detect fabric defects automatically, reducing manual inspection time by 60% and improving garment quality assurance workflows.</p>
@@ -254,19 +259,28 @@
         <!-- Wipro Section -->
         <div class="writeup-section" id="wipro">
             <h2>At Wipro Limited (Mar 2021 - Aug 2024)</h2>
-            <p><strong>Developer L3 - Mortgage & Financial Services</strong> (Sabbatical since Aug 2024 for Master's program)</p>
+            <p><strong>Software Engineer, Java / Backend - Mortgage & Financial Services</strong> (Sabbatical from Aug 2024 for Master's program; rejoined Wipro in Jul 2026 on Bank of America)</p>
             
             <h3>Team Leadership & Interface Re-architecture</h3>
-            <p>Led a team of 3 engineers to re-architect and rebuild the Azure-based Field Services Management interface in NetOxygen using C#, .NET Core 6+, React, and TypeScript, processing 130+ data points, reducing manual interventions by 70%, and achieving 87.9%+ delivery efficiency.</p>
+            <p>Led a team of 3 engineers to re-architect the Azure-based Field Services Management platform in NetOxygen into event-driven Java / Spring Boot microservices with a React / TypeScript front end, processing 130+ data points, eliminating 70% of manual interventions for thousands of daily users, and achieving 87.9%+ delivery efficiency.</p>
             
             <h3>Data Management & Compliance</h3>
-            <p>Owned delivery and maintenance of 250+ data points across 5 interfaces supporting Fannie Mae, Freddie Mac, and Ginnie Mae, improving data validation using LINQ and SQL Server stored procedures to reduce production incidents by 40%. I led the retrograde interface upgrade for Ginnie Mae, ensuring complete schema modernization.</p>
+            <p>Built a validation framework mapping 250+ investor data points to specification across 5 interfaces supporting Fannie Mae, Freddie Mac, and Ginnie Mae, keeping 200K+ monthly transaction files clearing first-pass investor edit checks and reducing production incidents by 40%. I led the retrograde interface upgrade for Ginnie Mae, ensuring complete schema modernization.</p>
+
+            <h3>J2EE Modernization</h3>
+            <p>Modernized legacy J2EE components (Servlets, JSP, JMS messaging) into Spring Boot services, migrating functionality incrementally so investor delivery kept running while application-server dependencies were retired.</p>
             
             <h3>API & Microservices Development</h3>
-            <p>Engineered RESTful APIs and microservices using Node.js and .NET Core to support FHA, VA, and conventional loan servicing workflows, ensuring 100% compliance with investor guidelines. My work spanned multiple loan types—conventional, VA, FHA, HELOC—supporting email synchronization across POS and LOS systems.</p>
+            <p>Built distributed Java / Spring Boot microservices and secure REST APIs with Spring Security (OAuth2 / JWT, RBAC, audit logging) to support FHA, VA, and conventional loan origination and post-closing workflows under audited change management, ensuring 100% compliance with investor guidelines. My work spanned multiple loan types—conventional, VA, FHA, HELOC—supporting email synchronization across POS and LOS systems.</p>
             
+            <h3>Event Pipelines & Data</h3>
+            <p>Built Kafka consumers for loan-status and document-processing events, with idempotent handling to survive redelivery and offset-replay recovery after downstream failures. Developed Apache Spark ETL jobs aggregating loan and servicing data across source systems for downstream reporting.</p>
+
+            <h3>Database Performance</h3>
+            <p>Tuned high-volume SQL Server and PostgreSQL workloads — data modeling, schema design, queries, stored procedures, and indexing — for financial reconciliation, cutting daily report generation time by 60%.</p>
+
             <h3>CI/CD & DevOps</h3>
-            <p>Implemented CI/CD pipelines using Azure DevOps, Jenkins, and GitHub Actions with Docker and Kubernetes (EKS), automating deployments and reducing release time by 50%. Periodically updated NuGet packages and Libraries to monitor security vulnerabilities and performance.</p>
+            <p>Implemented CI/CD pipelines using Azure DevOps, Jenkins, and GitHub Actions with Docker and Kubernetes (AKS), enforcing JUnit, Mockito, and SonarQube quality gates, automating deployments, and reducing release time by 50%. Owned production support and operational stability for regulated financial workloads. Periodically updated NuGet packages and Libraries to monitor security vulnerabilities and performance.</p>
             
             <h3>Quality Assurance & Security</h3>
             <p>Developed automated test suites using Selenium and integrated OWASP security scans, improving code quality and reducing vulnerabilities by 35%.</p>
@@ -283,6 +297,40 @@
             <p>Throughout, I embraced opportunities to learn new aspects of NetOxygen, proactively engaged with team members, and delivered solutions that balanced compliance, scalability, and client-specific customization.</p>
         </div>
 
+        <!-- Bank of America Section -->
+        <div class="writeup-section" id="bofa">
+            <h2>At Bank of America, via Wipro Limited (Jul 2026 - Present)</h2>
+            <p><strong>Software Engineer, Java Backend</strong> — Plano, TX (onsite)</p>
+
+            <h3>Axiom Platform Engineering</h3>
+            <p>Java backend engineering on Axiom, a Bank of America platform product — building and maintaining services inside the bank's regulated change-management and release process, holding production reliability across releases.</p>
+
+            <h3>Angular 17 → 22 Upgrade</h3>
+            <p>Leading a five-major-version migration of the product front end, covering standalone component adoption, the new built-in control-flow syntax, and RxJS and transitive dependency remediation, validated with regression coverage across the application.</p>
+
+            <h3>AI-Assisted Development</h3>
+            <p>Using GitHub Copilot while critically evaluating and validating AI-generated code for correctness, security, and internal engineering standards before merge.</p>
+        </div>
+
+        <!-- Applied AI Engineering Section -->
+        <div class="writeup-section" id="appliedai">
+            <h2>Applied AI Engineering (Independent, Plano TX · Dec 2025 - Jul 2026)</h2>
+
+            <h3><a href="https://github.com/sdshan99/paige" target="_blank" rel="noopener" style="color: #0a0a0a;">Paige — Deployed Multimodal AI Receptionist <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></h3>
+            <p>A conversational AI agent live with six salon businesses in Texas over iMessage, RCS, and SMS. Built with FastAPI, Groq (Llama 3.3 70B, Llama 4 Scout Vision), Whisper, Edge-TTS, Supabase Postgres, and OR-Tools.</p>
+            <ul>
+                <li>Cut LLM API calls ~80% and inference cost ~60% through heuristic intent routing in front of the model, so only requests that need generation reach it.</li>
+                <li>Cut booking confirmation latency from 2–3 minutes to under 5 seconds and lifted booking conversion 15% with webhook-driven event handling, including coalescing for burst and duplicate carrier delivery.</li>
+                <li>Built the agent on a nine-state persisted conversation state machine with function / tool calling, hand-rolled rather than framework-driven so state transitions stay replayable and debuggable.</li>
+                <li>Built a pgvector RAG layer on Supabase Postgres — ingestion pipeline, cosine ANN semantic search, similarity-floor filtering, and retrieval-log observability that measures what the retriever actually returned.</li>
+                <li>Integrated an OR-Tools CP-SAT constraint solver for multi-party group booking under availability and capacity constraints.</li>
+                <li>Multimodal end to end: a vision model for image inputs, Whisper Large V3 Turbo speech-to-text, and Edge-TTS spoken responses.</li>
+            </ul>
+
+            <h3><a href="https://github.com/sdshan99/solar-cell-defect-detection" target="_blank" rel="noopener" style="color: #0a0a0a;">Solar Cell EL Defect Detection <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></h3>
+            <p>Electroluminescence defect-detection pipeline combining YOLOv8 with classical computer vision, integrated to a manufacturing execution system over TCP/IP with SMB archiving. Containerized with Docker and CI, and validated against a mock MES harness before deployment.</p>
+        </div>
+
         <!-- Research & Development Section -->
         <div class="writeup-section" id="academic">
             <h2>Research & Development</h2>
@@ -290,8 +338,8 @@
             
             <ul>
                 <li>
-                    <strong>Time Series Analysis - Stock Prediction:</strong>
-                    Built a Transformer-based time-series forecasting system using PyTorch, TensorFlow, NumPy, and JAX with CUDA acceleration for Apple & Tesla stock prediction, improving predictive accuracy by 20% over LSTM baselines. The Transformer architecture leveraged attention mechanisms to capture long-range dependencies, demonstrating the importance of positional encoding and multi-head attention in financial forecasting.
+                    <strong><a href="https://github.com/sdshan99/FinSight-AI-stock-forecasting-tft-transformer-" target="_blank" rel="noopener" style="color: #0a0a0a;">FinSight — Transformer + Temporal Fusion Transformer Forecasting <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></strong>
+                    Built a financial time-series forecasting pipeline in PyTorch reaching R² 0.91 (MAE 0.079, RMSE 0.101) on held-out AAPL evaluation, up from a −0.45 baseline, through feature engineering and temporal-fusion attention. Benchmarked temporal-fusion attention against baseline architectures and analyzed where the model failed, not just headline error.
                 </li>
                 
                 <li>
@@ -300,13 +348,8 @@
                 </li>
                 
                 <li>
-                    <strong>Real-Time Navigation Aid for Visually Impaired:</strong>
-                    Built an adaptive turn detection system using Python, OpenCV, and YOLO with geometric gap analysis algorithms. The system identifies obstacles with high accuracy and low latency, optimized with ONNX Runtime and TensorRT for GPU acceleration. Implemented audio feedback mapping that converts detected objects into spatialized voice cues, allowing users to "hear" their surroundings.
-                    <ul style="margin-top: 1rem;">
-                        <li>Achieved inference speeds under 30ms per frame with GPU acceleration</li>
-                        <li>Trained with custom datasets for indoor and outdoor object detection</li>
-                        <li>GPU deployment offered ~12× speedup while maintaining accuracy above 92%</li>
-                    </ul>
+                    <strong><a href="https://github.com/LNSHRIVAS/AssistedVision" target="_blank" rel="noopener" style="color: #0a0a0a;">AssistedVision — Real-Time Assistive Navigation <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></strong>
+                    Owned the perception and tracking pipeline on a five-person team — YOLOv8 detection and instance segmentation, MiDaS monocular depth estimation, and Kalman tracking fused into a risk-scoring model that drives real-time audio navigation guidance, so visually impaired users can "hear" their surroundings.
                 </li>
                 
                 <li>
@@ -350,6 +393,9 @@
             <h2>Certifications & Training</h2>
             <ul>
                 <li>
+                    <strong>AWS Certified Solutions Architect – Associate (In Progress)</strong>
+                </li>
+                <li>
                     <strong>Full-Stack AWS + React Course:</strong>
                     Event-driven patterns with Lambda, S3, SQS - Applied to prototype deployments and cloud integration.
                 </li>
@@ -373,7 +419,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Sudharsan Thiyagarajan. All Rights Reserved.</p>
+            <p>&copy; 2026 Sudharsan Thiyagarajan. All Rights Reserved.</p>
         </div>
     </footer>
 

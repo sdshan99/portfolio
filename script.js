@@ -77,29 +77,13 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// Contact form handling
+// Contact form: submits directly to FormSubmit (action attribute in index.html).
+// The previous handler blocked the submission, so messages were never sent.
 const contactForm = document.getElementById('contact-form');
-
 if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-
-        // Get form data
-        const formData = {
-            name: document.getElementById('name').value,
-            email: document.getElementById('email').value,
-            subject: document.getElementById('subject').value,
-            message: document.getElementById('message').value
-        };
-
-        // Here you would typically send the data to a server
-        console.log('Form submitted:', formData);
-
-        // Show success message
-        alert('Thank you for your message! I will get back to you soon.');
-
-        // Reset form
-        contactForm.reset();
+    contactForm.addEventListener('submit', function() {
+        const btn = contactForm.querySelector('button[type="submit"]');
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
     });
 }
 
